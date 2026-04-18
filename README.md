@@ -1,5 +1,7 @@
 # strawberry
 
+One package for all your parallel computing needs.
+
 [![Package Version](https://img.shields.io/hexpm/v/strawberry)](https://hex.pm/packages/strawberry)
 [![Hex Docs](https://img.shields.io/badge/hex-docs-ffaff3)](https://hexdocs.pm/strawberry/)
 
